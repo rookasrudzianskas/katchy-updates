@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Reference copy of Katchy's Sparkle feed. The live feed is appcast.xml on the main branch of the public repo
+    rookasrudzianskas/katchy-updates, served at
+        https://raw.githubusercontent.com/rookasrudzianskas/katchy-updates/main/appcast.xml
+    (SUFeedURL in leanring-buddy/Info.plist). scripts/ship-release.sh generates every item with Sparkle's
+    generate_appcast and copies the live feed back here after each release; do not edit items by hand.
+    An empty channel means "no update available". Runbook: docs/APP_UPDATES.md.
+-->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <channel>
+        <title>Katchy</title>
+        <link>https://github.com/rookasrudzianskas/katchy-updates/releases</link>
+        <description>Updates for Katchy.</description>
+        <language>en</language>
+    </channel>
+</rss>
