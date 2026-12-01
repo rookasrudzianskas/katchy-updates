@@ -14,6 +14,26 @@
         <description>Updates for Katchy.</description>
         <language>en</language>
         <item>
+            <title>4.0.3</title>
+            <pubDate>Tue, 01 Dec 2026 16:55:47 +0200</pubDate>
+            <link>https://github.com/rookasrudzianskas/katchy-updates/releases</link>
+            <sparkle:version>403</sparkle:version>
+            <sparkle:shortVersionString>4.0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.3</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Katchy 4.0.3
+
+- **Try again from the notch.** When an agent's run does not finish, its notice now offers Try again as well as Open.
+- **A sharper Katchy Studio.** The top bar keeps its labels whole, the working mark no longer covers your headline, and buttons, fields and tabs line up across every page.
+- **A smoother first run.** The welcome and setup screens got a careful pass on spacing, wording and contrast.
+- **Cleaner Home cards.** A card counts its steps the same way at the side and in front, its close button no longer covers what the agent made, and suggestions use clear icons.
+- **Tidier Chat, Workplace and Settings.** The conversation no longer fades under the header when you have not scrolled, and dozens of small alignment, spacing and wording details are fixed.
+- **More dependable follow-ups.** When you add a follow-up while an agent finishes, its turn counts as done and the card keeps working until the follow-up starts.
+- **Home goes Home.** In the Workplace, the Home tab always takes you Home; Back to Spaces stays one click away when you came from Spaces.
+]]></description>
+            <enclosure url="https://github.com/rookasrudzianskas/katchy-updates/releases/download/v4.0.3/Katchy-4.0.3.zip" length="1314160606" type="application/octet-stream" sparkle:edSignature="f8scsgPCPi7DaTYS/MiBejuNn+8eMsX1NHzV6MZltoefppuwv7ZrUvZThxiDN5jgU5EY3KBZdXGh6yGHQyA5Dw=="/>
+        </item>
+        <item>
             <title>4.0.2</title>
             <pubDate>Tue, 01 Dec 2026 09:54:05 +0200</pubDate>
             <link>https://github.com/rookasrudzianskas/katchy-updates/releases</link>
