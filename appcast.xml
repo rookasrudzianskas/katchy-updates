@@ -14,6 +14,29 @@
         <description>Updates for Katchy.</description>
         <language>en</language>
         <item>
+            <title>4.0.2</title>
+            <pubDate>Tue, 01 Dec 2026 09:54:05 +0200</pubDate>
+            <link>https://github.com/rookasrudzianskas/katchy-updates/releases</link>
+            <sparkle:version>402</sparkle:version>
+            <sparkle:shortVersionString>4.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.3</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Katchy 4.0.2
+
+- **Signing in lands in the notch.** After you sign in on heyyykatchy.com, Open Katchy brings up the notch on your account, so you see you are in.
+- **A simpler Account.** Your plan, usage and account actions sit in one tidy place, with nothing hidden behind hover and no empty space.
+- **A cleaner Workplace.** One calm bar along the top, and suggestions as cards picked for you, with the real icons of the apps and tools you use.
+- **Fresh ideas without updating.** Announcements, conversation starters, ideas and tips from Katchy now arrive on their own, no update needed.
+- **Report a bug in one step.** Settings has Report a bug: describe what happened and send it to Rokas on X. You see every detail before it is sent.
+- **Agents explain themselves.** A working agent always says what it is doing, and if a run does not finish you get a short notice in plain words with an Open button, instead of finding out later.
+- **Clearer status.** Status dots in front of labels are gone; running, done and needs-attention now show as clear symbols.
+- **Neater chat.** The button that covered the start of your first message is gone. What Katchy remembers is a right-click or Shift-Command-M away.
+- **Polished everywhere.** Home, Chat, App Builder, Katchy Studio, Settings and onboarding got a careful pass on spacing, wording, empty states and accessibility.
+- **Snappier and lighter.** Katchy does less work while the notch is closed, and switching pages feels quicker.
+]]></description>
+            <enclosure url="https://github.com/rookasrudzianskas/katchy-updates/releases/download/v4.0.2/Katchy-4.0.2.zip" length="1353281717" type="application/octet-stream" sparkle:edSignature="ftJrgqkded8Jl0PCjAd9ZoDsfKYatI9tXtiyM3SIVE/rcrCsue/pgOLjQ2XcTHUESO2DP/vfwAPLd2rQcIUhBA=="/>
+        </item>
+        <item>
             <title>4.0.1</title>
             <pubDate>Mon, 30 Nov 2026 08:41:44 +0200</pubDate>
             <link>https://github.com/rookasrudzianskas/katchy-updates/releases</link>
