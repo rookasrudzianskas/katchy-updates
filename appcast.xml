@@ -14,6 +14,24 @@
         <description>Updates for Katchy.</description>
         <language>en</language>
         <item>
+            <title>4.0.6</title>
+            <pubDate>Wed, 02 Dec 2026 23:34:57 +0200</pubDate>
+            <link>https://github.com/rookasrudzianskas/katchy-updates/releases</link>
+            <sparkle:version>406</sparkle:version>
+            <sparkle:shortVersionString>4.0.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.3</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Katchy 4.0.6
+
+- **Desktop widgets are back.** Agents, Needs you, Ask Katchy, Today, Ideas, Usage and Pinned skills keep up with Katchy on their own, without slowing it down.
+- **They look like Katchy.** Your agents appear on the same cards as on Home, in their own colours, with a clear state and a calm progress line. Needs you comes down like a notice from the notch, and Ask Katchy has the Talk button with Katchy sitting on it.
+- **Make them yours.** Edit a widget to choose what it shows, hide names on a shared screen, or pin the skills you run most.
+- **One click away.** Click a widget to land in the right place: an agent, an idea, Katchy Studio, your account or a new question. A pinned skill always asks before it runs.
+- **Never empty.** When nothing needs you, a widget says what is still working or how to start, instead of leaving a blank space.
+]]></description>
+            <enclosure url="https://github.com/rookasrudzianskas/katchy-updates/releases/download/v4.0.6/Katchy-4.0.6.zip" length="1353867875" type="application/octet-stream" sparkle:edSignature="LzaGhiNPqMm90IztDTQWpI9E64ewKGAUUYCGfFskcl6hezUWKOhfqtqt2zAYjmxb/oP9a+wlmV8ehyf7CZOxAQ=="/>
+        </item>
+        <item>
             <title>4.0.5</title>
             <pubDate>Tue, 01 Dec 2026 21:04:55 +0200</pubDate>
             <link>https://github.com/rookasrudzianskas/katchy-updates/releases</link>
